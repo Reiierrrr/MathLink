@@ -1,0 +1,13 @@
+5.9 starting (0.4784104712041344, 277, 341)
+5.9 input 6019 training rows 746 validation 6749 isolated 130061 total strokes
+44.9 epoch 1 train 0.3016 validation 0.4879 exact+roles 269 tokens only 330
+89.4 epoch 2 train 0.2797 validation 0.489 exact+roles 261 tokens only 333
+147.4 epoch 3 train 0.2711 validation 0.4938 exact+roles 277 tokens only 338
+175.2 epoch 4 train 0.2699 validation 0.4817 exact+roles 267 tokens only 334
+257.5 epoch 5 train 0.2595 validation 0.4901 exact+roles 275 tokens only 323
+270.7 epoch 6 train 0.2518 validation 0.4894 exact+roles 280 tokens only 336
+300.9 epoch 7 train 0.2517 validation 0.4863 exact+roles 280 tokens only 341
+12.4 starting (0.47841047014383675, 277, 341)
+12.4 input 6019 training rows 746 validation 6749 isolated 130061 total strokes
+13.6 quantized 674100 bytes 0.4820534445971149 265 332
+21.7 validation loss [(1.2, 0.459764), (1.298, 0.457323)]

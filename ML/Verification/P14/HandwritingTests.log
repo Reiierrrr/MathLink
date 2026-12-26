@@ -1,0 +1,37 @@
+Read 5+5= | approved | Pen shapes · 5+5 / Whole line ·  / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / P12 · equation and symbol readers agree / ms · whole OCR 0.3 · shapes and crops 12.4 · layout 63.8 · decision 2.0
+Read 5+5= | approved | Pen shapes · 5+5 / Whole line · 5→5 / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / P12 · equation and symbol readers agree / ms · whole OCR 0.1 · shapes and crops 2.0 · layout 19.0 · decision 1.8
+Read 5^3= | approved | Pen shapes · 5^3 / Whole line · 53 / Next layout · 9^3 · gap 6.70 / P12 equations · 5^3= · minimum 0.999 · margin 0.997 / P12 · equation and symbol readers agree / ms · whole OCR 0.1 · shapes and crops 0.4 · layout 9.2 · decision 1.5
+Read 5^4= | approved | Pen shapes · 5^4 / Whole line ·  / Next layout · 9^4 · gap 5.23 / P12 equations · 5^4= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.3 · layout 20.7 · decision 2.1
+Read 6+6= | approved | Pen shapes · 6+6 / Whole line ·  / Next layout · 0+6 · gap 4.89 / P12 equations · 6+6= · minimum 0.999 · margin 0.998 / P12 · equation and symbol readers agree / ms · whole OCR 0.2 · shapes and crops 0.4 · layout 18.4 · decision 1.4
+Read (5)/(5)= | approved | Pen shapes · (5)/(5) / Whole line ·  / P7 layout · (5)/(5)= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.2 · shapes and crops 0.3 · layout 0.9 · decision 0.6
+Read (5)/(2)= | approved | Pen shapes · (5)/(2) / Whole line ·  / P7 layout · (5)/(2)= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.3 · layout 0.9 · decision 0.8
+Read (1)/(2)+(3)/(4)= | approved | Whole line ·  / Raised strokes · []    Fractions · 2 / Next layout · (1)/(2)+(3)/(21) · gap 2.41 / P7 layout · (1)/(2)+(3)/(4)= · minimum 0.962 · margin 0.932 / ms · whole OCR 0.1 · shapes and crops 0.0 · layout 4.6 · decision 1.7
+Read 1+(5)/(2)= | approved | Whole line ·  / Raised strokes · []    Fractions · 1 / P7 layout · 1+(5)/(2)= · minimum 0.961 · margin 0.932 / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 3.7 · decision 1.0
+Read 5+5= | Check 5 or 6 | Pen shapes · 5+5 / Whole line · 6+6 | 6+6 / Digit conflict · 5+5= / 6+6= / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 1.5 · layout 19.6 · decision 1.9
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1, 2] + · geometry 1.00 · margin 1.00 | [3] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read 5^3= | Check 5 or 6 | Pen shapes · 5^3 / Whole line · 6^3 / Digit conflict · 5^3= / 6^3= / Next layout · 9^3 · gap 6.70 / P12 equations · 5^3= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.5 · layout 10.4 · decision 1.5
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1] 3 · cnn 1.00 · margin 1.00 · P6 3 1.00
+Read 5+5= | Check 5+5= or 6+4= | Pen shapes · 5+5 / Whole line · 6+4 / Digit conflict · 5+5= / 6+4= / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 1.0 · layout 21.7 · decision 1.9
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1, 2] + · geometry 1.00 · margin 1.00 | [3] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read (5)/(5)= | Check (5)/(5)= or 6/6= | Pen shapes · (5)/(5) / Whole line · 6/6 / P7 layout · (5)/(5)= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.2 · shapes and crops 0.5 · layout 1.3 · decision 0.8
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1] / · geometry 1.00 · margin 1.00 | [2] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read 5+5= | Check 5+5= or 5-5= | Pen shapes · 5+5 / Whole line · 5-5 / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.3 · shapes and crops 1.0 · layout 24.2 · decision 1.7
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1, 2] + · geometry 1.00 · margin 1.00 | [3] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read 5y+5=0 | approved | Pen shapes · 5y+5=0 / Whole line ·  / Next layout · 59+5=0 · gap 3.57 / P12 equations · 5y+5=0 · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 2.1 · layout 68.1 · decision 9.6
+Read y= | approved | Whole line ·  / Raised strokes · []    Fractions · 0 / Pen shapes · y= / P7 layout · y= · minimum 0.999 · margin 0.998 / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 0.5 · decision 0.7
+Read +1= | Check how the symbols are grouped | Pen shapes · +1 / Whole line ·  / P12 draft · +1= / ms · whole OCR 0.1 · shapes and crops 0.1 · layout 18.3 · decision 0.6
+[0, 1] + · geometry 0.80 · margin 0.69 · P6 + 1.00 | [2] 1 · sequence 0.91 · margin 0.85 · CNN 1 0.96
+Read (4 | Check how the symbols are grouped | Whole line ·  / Raised strokes · []    Fractions · 0 / P12 draft · (4 / ms · whole OCR 6.3 · shapes and crops 45.1 · layout 23.2 · decision 4.6
+[0] ( · sequence 0.92 · margin 0.87 · CNN ( 1.00 | [1, 2] 4 · sequence 0.98 · margin 0.96 · CNN 4 1.00
+Read y=3x^3+5x | approved | Pen shapes · y=3x^3+5x / Whole line ·  / Next layout · y=3x^3+9x · gap 4.18 / P12 equations · y=3x^3+5x · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 5.1 · layout 70.9 · decision 3.8
+Read dy/dx= | approved | Pen shapes · dy/dx / Whole line ·  / P7 layout · dy/dx= · minimum 0.999 · margin 0.998 / ms · whole OCR 0.1 · shapes and crops 0.6 · layout 2.4 · decision 0.8
+Read ∫3x^2+x+5dx= | approved | Pen shapes · ∫3x^2+x+5dx / Whole line ·  / Next layout · ∫3x^2+x+9dx · gap 6.49 / P12 equations · ∫3x^2+x+5dx= · minimum 0.995 · margin 0.994 / ms · whole OCR 2.7 · shapes and crops 1.7 · layout 72.8 · decision 4.2
+P12 equations · pass
+P7 CNN · pass
+RowNet 102M v5 · pass · 282 ms
+Test mask read as 5y+5=0
+Calculator · 4 of 4 passed
+Stroke checks · 6 of 6 passed
+Page layout · 4 of 4 passed
+Synthetic samples only. Try your own writing next.
+103 of 103 aligned ink checks passed

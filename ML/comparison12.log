@@ -1,0 +1,5 @@
+P8 rows 746 tokens exact 325 tokens+position exact 267 alignment loss/stroke 0.469956
+P12 rows 746 tokens exact 332 tokens+position exact 265 alignment loss/stroke 0.457323
+P12 fraction 0.25 rows 746 tokens exact 337 tokens+position exact 276 alignment loss/stroke 0.462603
+P12 fraction 0.5 rows 746 tokens exact 341 tokens+position exact 275 alignment loss/stroke 0.457994
+P12 fraction 0.75 rows 746 tokens exact 338 tokens+position exact 271 alignment loss/stroke 0.45619

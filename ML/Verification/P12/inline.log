@@ -1,0 +1,23 @@
+DRAFT 230 correct automatic 132 wrong automatic 0 previews 98 first exact 93 exact offered 97 one digit 1 two digits 0 no draft 0 total requiring full editor 0
+../data/p6_replay.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [230, 225, 132, 0, 98, 0]
+addition [75, 72, 60, 0, 15, 0]
+conflicting OCR [30, 29, 0, 0, 30, 0]
+fraction [50, 49, 26, 0, 24, 0]
+power [75, 75, 46, 0, 29, 0]
+Full review two bars (2)/(4)+(8)/(4)=  [] Check the handwriting
+Full review two bars (1)/(3)+(8)/(5)=  [] Check the handwriting
+Full review prefix 4+(3)/(1)=  [] Check the handwriting
+Full review unequal (8)/(2)=  [] Check the handwriting
+Full review prefix 9+(7)/(1)=  [] Check the handwriting
+Full review two bars (2)/(8)+(8)/(7)=  [] Check the handwriting
+Needs full edit unequal (7)/(5)= 75=
+Needs full edit two bars (7)/(5)+(4)/(8)= (7)/(5)+(21)/(8)=
+DRAFT 300 correct automatic 133 wrong automatic 0 previews 161 first exact 138 exact offered 151 one digit 8 two digits 0 no draft 6 total requiring full editor 8
+../data/stress7.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [300, 270, 133, 0, 167, 0]
+prefix [60, 56, 32, 0, 28, 0]
+raised [60, 58, 41, 0, 19, 0]
+same sum conflict [60, 50, 0, 0, 60, 0]
+two bars [60, 49, 23, 0, 37, 0]
+unequal [60, 57, 37, 0, 23, 0]

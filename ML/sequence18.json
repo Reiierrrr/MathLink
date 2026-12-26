@@ -1,0 +1,36 @@
+{
+  "trainingPool": 17985,
+  "validationCandidates": {
+    "checkpoint18": {
+      "total": 759,
+      "exact": 278,
+      "loss": 0.5489726015544535
+    },
+    "extended18": {
+      "total": 759,
+      "exact": 305,
+      "loss": 0.47031612472414813
+    },
+    "mean": {
+      "total": 759,
+      "exact": 310,
+      "loss": 0.48138177288850775
+    }
+  },
+  "chosen": "mean",
+  "validation": {
+    "total": 759,
+    "exact": 310,
+    "strong": 90,
+    "strongExact": 81
+  },
+  "cutoff": -0.15162772959160975,
+  "test": {
+    "total": 720,
+    "exact": 317,
+    "strong": 88,
+    "strongExact": 79
+  },
+  "parameters": 578436,
+  "sha256": "a05d97093e9cfac962c7b943364613f0bcd1a71da64c0cb157f7f8c784c9c85f"
+}

@@ -1,0 +1,3 @@
+Max logit error 5.722046e-06
+../data/test17.json 720 grammar 149 old 55 sequence 317 either (oracle) 327 old approved 4 wrong 0 sequence ms p50 p95 5.676980000032472 10.546662000024298
+../data/unseen.json 89 grammar 72 old 73 sequence 64 either (oracle) 77 old approved 4 wrong 0 sequence ms p50 p95 5.300636000015402 9.370955999997932

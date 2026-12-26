@@ -1,0 +1,4 @@
+# Prototype 2
+Larger 256-96-48-23 glyph MLP, 30,455 parameters, 15,120 synthetic template variants. Training accuracy is not a held-out measure. Existing conservative tie-break remains. No full-expression model or real handwriting training yet.
+Automatic recognition now scans up to eight trailing-equals rows after a quiet period instead of requiring the last two page strokes to be equals. Existing exact drawing revision checks remain; cancellation during writing is intentional and unfinished rows are retried after quiet. Existing placed notes are skipped by source bounds. Linked x= requests can use an approved nearby linear equation. Library uses a Notes-inspired list and grouped background. Editor appearance retained.
+Linux Swift math and recognition fixtures passed; UI syntax parsed only. iPad build, latency, handwriting accuracy and answer placement require device testing. No paid training used.

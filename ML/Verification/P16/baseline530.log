@@ -1,0 +1,21 @@
+data/p6_replay.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [230, 230, 230, 0, 0, 0]
+addition [75, 75, 75, 0, 0, 0]
+conflicting OCR [30, 30, 30, 0, 0, 0]
+fraction [50, 50, 50, 0, 0, 0]
+power [75, 75, 75, 0, 0, 0]
+MISS (5)/(9)= (5)/(9)= Whole line ·  Check the handwriting
+MISS 7^3= 7^3= Pen shapes · 7^3 Check the handwriting
+MISS 4+1= 1+4= Whole line · 1+4 | 1+4 Check the handwriting
+MISS (1)/(7)+(1)/(2)= (1)/(2)+(7)/(2)= Whole line ·  Check how the symbols are grouped
+MISS 2+(8)/(7)= 2+(8)/(7)= Whole line ·  Check the handwriting
+MISS 2+8= 2+8= Whole line · 8+2 | 8+2 Check 2+8= or 8+2=
+MISS (5)/(6)= (5)/(6)= Whole line ·  Check the handwriting
+MISS (3)/(6)= (1)/(6)= Whole line ·  Check how the symbols are grouped
+data/stress7.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [300, 297, 292, 0, 8, 0]
+prefix [60, 60, 59, 0, 1, 0]
+raised [60, 60, 59, 0, 1, 0]
+same sum conflict [60, 59, 58, 0, 2, 0]
+two bars [60, 59, 59, 0, 1, 0]
+unequal [60, 59, 57, 0, 3, 0]

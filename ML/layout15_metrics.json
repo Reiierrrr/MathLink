@@ -1,0 +1,66 @@
+{
+  "parameters": 5247240,
+  "sha256": "07e5ef314dd32f064e5a82eb34146617194bd2c48095f0697ecb91449969e170",
+  "split_sizes": [
+    32000,
+    2500,
+    2500
+  ],
+  "epoch": 6,
+  "temperature": 1.1076554448693532,
+  "valid_loss_before": 0.3596760630607605,
+  "valid_loss_after": 0.3584173023700714,
+  "test_logloss": 0.3596970736980438,
+  "joint": 517,
+  "always_absent_joint": 95,
+  "labels": {
+    "fraction": {
+      "positives": 643,
+      "tp": 523,
+      "fp": 176,
+      "fn": 120
+    },
+    "radical": {
+      "positives": 129,
+      "tp": 33,
+      "fp": 15,
+      "fn": 96
+    },
+    "superscript": {
+      "positives": 1136,
+      "tp": 634,
+      "fp": 246,
+      "fn": 502
+    },
+    "subscript": {
+      "positives": 1268,
+      "tp": 950,
+      "fp": 454,
+      "fn": 318
+    },
+    "integral": {
+      "positives": 43,
+      "tp": 14,
+      "fp": 13,
+      "fn": 29
+    },
+    "equals": {
+      "positives": 1391,
+      "tp": 1211,
+      "fp": 565,
+      "fn": 180
+    },
+    "summation": {
+      "positives": 90,
+      "tp": 24,
+      "fp": 6,
+      "fn": 66
+    },
+    "parentheses": {
+      "positives": 1166,
+      "tp": 868,
+      "fp": 303,
+      "fn": 298
+    }
+  }
+}

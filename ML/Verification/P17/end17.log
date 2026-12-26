@@ -1,0 +1,27 @@
+3 saved-equation link checks passed
+Solve x = 1, 2, 3
+Expand x^3 + x^2 + 1/3x + 1/27
+Factor (x)·(x-2)·(x+2)
+Inequality (5/2 − 1/2) ≤ x ≤ (5/2 + 1/2)
+Simultaneous equations x = 3
+y = 1
+Indefinite integral (1/2x)*exp(2x)+(-1/4)*exp(2x) + C
+Definite integral 10
+Derivative (cos((x^2))*(2*x))
+Where differentiable on the original domain.
+Partial derivative ((x^2)+cos(y))
+Where differentiable on the original domain.
+Limit ≈ 1
+Taylor polynomial P₈(x) ≈ 1 + 1·x + 0.5·x^2 + 0.1666666667·x^3 + 0.04166666667·x^4 + 0.008333333333·x^5 + 0.001388888889·x^6 + 0.0001984126984·x^7 + 2.48015873E-05·x^8
+Determinant & inverse det = -2
+Inverse
+-2   1
+3/2   -1/2
+Vector products Dot product = 0
+Cross product = (0, 0, 1)
+Complex arithmetic 1/10 + 7/10i
+Simplify square root 6·√2
+Finite sum 5
+Binomial probability ≈ 0.1171875
+395 advanced checks passed
+Visual17 3441 3498 max logit difference 2.861023e-06

@@ -1,0 +1,10 @@
+{
+  "tokens": 5391,
+  "correct": 5264,
+  "rows": 1024,
+  "exact": 903,
+  "vocabulary": "0123456789xy+-=∫df()/",
+  "parameters": 102144252,
+  "sha256": "6f0b0575057cf7abdb096af076772629bc50bbee5562bd512142744d421e5f29",
+  "synthetic": true
+}

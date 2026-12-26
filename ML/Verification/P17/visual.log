@@ -1,0 +1,1 @@
+{'sha256': 'd22a286c78bb3eb68c983a537cb2c5535d810c5c72fcc20068c339214c1e2b64', 'parameters': 58858, 'train': 6246, 'valid': 1248, 'validCorrect': 1218, 'epoch': 23, 'temperature': 1.4182396246159066, 'test': 3498, 'correct': 3441}

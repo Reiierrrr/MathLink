@@ -1,0 +1,13 @@
+CNN parity 10 max feature error 0.0 max logit error 1.1444092e-05
+RowNet maximum logit difference 0.001701355
+232 of 232 recognition and layout fixture checks passed.
+Storage checks passed.
+99 checks passed.
+P7 CNN · pass
+RowNet 102M v5 · pass · 296 ms
+Test mask read as 5y+5=0
+Calculator · 4 of 4 passed
+Stroke checks · 6 of 6 passed
+Page layout · 4 of 4 passed
+Synthetic samples only. Try your own writing next.
+94 of 94 aligned ink checks passed

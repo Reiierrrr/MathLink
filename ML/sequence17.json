@@ -1,0 +1,17 @@
+{
+  "train": 9166,
+  "validation": {
+    "total": 759,
+    "exact": 227,
+    "loss": 0.6183474876663901
+  },
+  "test": {
+    "total": 720,
+    "exact": 226,
+    "loss": 0.5144327998161315
+  },
+  "epoch": 20,
+  "alphabet": "~0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ+-=\u222b()/<>|[]!.,:\u00d7\u00b7\u00f7\u03c0\u221e\u2264\u2265\u2260\u00b1\u2192\u03b1\u03b2\u03b8\u03b3\u03bb\u03b4^_",
+  "parameters": 206018,
+  "sha256": "cb2cad0d9e9d1b346471f768ef4c7e5e2d34b6299a63c5d6bae6da400f80870c"
+}

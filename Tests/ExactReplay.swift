@@ -1,0 +1,40 @@
+import Foundation
+
+/// Strict joint scoring. Identical answers for different transcripts fail.
+@main struct ExactReplay {
+    struct Sample: Decodable {
+        let kind: String
+        let label: String
+        let paths: [[[Double]]]
+        let heads: [String]
+    }
+    static func main() async throws {
+        for file in CommandLine.arguments.dropFirst() {
+            let data = try Data(contentsOf:URL(fileURLWithPath:file))
+            let samples = try JSONDecoder().decode([Sample].self,from:data)
+            var counts = [String:[Int]]()
+            for s in samples {
+                let p = s.paths.map { $0.map { CGPoint(x:$0[0],y:$0[1]) } }
+                let b = p.map { $0.reduce(CGRect.null) { $0.union(CGRect(x:$1.x-0.5,y:$1.y-0.5,width:1,height:1)) } }
+                let reading = await InkRecognition(boxes:b,paths:p,trailingEquals:true).read { ids in
+                    InkSample(heads:ids.count == p.count ? s.heads : [])
+                }
+                let exact = reading.best == s.label
+                var row = [1,exact ? 1:0,0,0,0,0]
+                switch AutoDecision.evaluate(reading) {
+                case .review: row[4] = 1
+                case .answer(_,let answer):
+                    let same = InkMathReview.review(s.label).answer == answer
+                    row[exact && same ? 2 : 3] = 1
+                    if same && !exact { row[5] = 1 }
+                }
+                for name in [s.kind,"TOTAL"] {
+                    let old = counts[name] ?? Array(repeating:0,count:6)
+                    counts[name] = zip(old,row).map(+)
+                }
+            }
+            print(file,"[N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]")
+            for key in counts.keys.sorted() { print(key,counts[key]!) }
+        }
+    }
+}

@@ -1,0 +1,15 @@
+0.4 warmup (31500, 256)
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (15) reached and the optimization hasn't converged yet.
+  warnings.warn(
+23.4 warmup finished
+23.4 parameters 102144252
+23.8 step 0 {'tokens': 2003, 'correct': 1991, 'rows': 384, 'exact': 372}
+31.6 step 8 {'tokens': 2054, 'correct': 2046, 'rows': 384, 'exact': 376}
+40.7 step 16 {'tokens': 2012, 'correct': 2004, 'rows': 384, 'exact': 376}
+48.4 step 24 {'tokens': 1944, 'correct': 1939, 'rows': 384, 'exact': 379}
+57.1 step 32 {'tokens': 1941, 'correct': 1932, 'rows': 384, 'exact': 375}
+66.3 step 40 {'tokens': 2084, 'correct': 2082, 'rows': 384, 'exact': 382}
+75.5 step 48 {'tokens': 1942, 'correct': 1937, 'rows': 384, 'exact': 379}
+83.9 step 56 {'tokens': 2065, 'correct': 2059, 'rows': 384, 'exact': 378}
+93.4 export 103859188
+96.4 held-out {'tokens': 5391, 'correct': 5263, 'rows': 1024, 'exact': 901, 'vocabulary': '0123456789xy+-=∫df()/', 'parameters': 102144252, 'sha256': 'a51684b8f9f47e7b4eb80442d8ac0d94bcd07600f8d5907073006362b46bacda', 'synthetic': True}

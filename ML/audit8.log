@@ -1,0 +1,4 @@
+PASS disjoint training IDs and token/position prompts, generated text exclusions
+Full-row training prompts 3587 P7 prompts 55 test prompts 13
+P7 97 ordered rows SHA256 e7fc594c01086304ee26e61f227177f3c6b106b1b48ba6e361f6adcb02824cd5
+held 66 ordered rows SHA256 29868e6f45a173d54a6779c01025442dc0f65bbafec6beee004033c39e59e0cd

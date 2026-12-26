@@ -1,0 +1,3 @@
+# Prototype 10 - Glass Edition
+
+New glass library, sidebar, recent notebook hero, notebook ink previews, paper template picker, theme and motion settings, AI benchmark panel, and standalone Math Lab with notebook save selection. Native glass uses the existing iOS 26 / Swift 6.2 availability-gated helper; older systems use material fallback. Zoom navigation requires iOS 18. No artificial launch delay. Notebook editor, Math Lab internals, storage schema and model weights unchanged. No personal training or new app icon. Linux Swift syntax parsing only; native build and visual testing required. Back up notebooks before installation.

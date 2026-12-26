@@ -1,0 +1,107 @@
+PASS: linear equation
+PASS: brackets and negative numbers
+PASS: x on both sides
+PASS: fractional solution
+PASS: all real solutions
+PASS: no solution
+PASS: valid algebra step
+PASS: invalid arithmetic step
+PASS: standard precedence
+PASS: power before unary minus
+PASS: right-associative exponent
+PASS: Unicode operators
+PASS: decimal cancellation
+PASS: reject division by zero
+PASS: reject nonlinear equation
+PASS: reject variable denominator
+PASS: reject wrong variable
+PASS: reject malformed equation
+PASS: reject incomplete input
+PASS: reject ambiguous digit sequences
+PASS: two real roots
+PASS: descending parabola
+PASS: decimal repeated root
+PASS: no real roots
+PASS: zero root
+PASS: zero leading coefficient
+PASS: decimal input
+PASS: out-of-range rejected
+PASS: non-finite rejected
+PASS: limited precision
+PASS: vertex and gradient
+PASS: scanned calculation
+PASS: scanned equation
+PASS: scanned steps
+PASS: scanned step error
+PASS: empty scan
+PASS: explain balance
+PASS: first incorrect step only
+PASS: wrong numeric equality
+PASS: chained arithmetic lines
+PASS: undefined numeric step
+PASS: malformed line cannot be inserted
+PASS: no unique solution
+PASS: invalid scan
+PASS: unbalanced right side
+PASS: identity replacing equation
+PASS: Arabic numerals
+PASS: alternate multiplication
+PASS: variable preserved
+PASS: one equals
+PASS: wrong step preserved
+PASS: ambiguous zero
+PASS: empty scan
+PASS: differentiate
+PASS: stacked dy dx
+PASS: contextual derivative
+PASS: require function
+PASS: integrate
+PASS: power of bracket
+PASS: superscript 10
+PASS: numeric superscript 4
+PASS: power of constant
+PASS: polynomial limits
+PASS: reject variable division
+PASS: no unsupported function
+PASS: solve with trailing equals
+PASS: fraction stack aligned with equals
+PASS: isolated lines stay separate
+PASS: raised exponent
+PASS: square after spatial repair
+PASS: degree mode
+PASS: cosine
+PASS: undefined tangent
+PASS: ambiguous argument
+PASS: two column polynomial
+PASS: incomplete expression
+PASS: no invented product
+PASS: read product
+PASS: columns
+PASS: both raised twos
+PASS: flat 22
+PASS: linked solve request
+PASS: linked y request
+PASS: standalone solve y
+PASS: mixed variables are not the same variable
+PASS: missing right hand side
+PASS: y binding
+PASS: no implicit solve from a function
+PASS: center dot before differential
+PASS: decimal and dot
+PASS: bounded integral
+PASS: reversed limits
+PASS: malformed upper bound
+PASS: function power
+PASS: value
+PASS: slope
+PASS: second derivative
+PASS: no definition
+PASS: invalid power
+99 checks passed.
+PASS: P9 worksheet dependency chain
+PASS: P9 worksheet redefinition
+PASS: P9 undefined variable
+PASS: P9 worksheet rejects equation
+PASS: P9 worksheet division by zero
+PASS: P9 correction candidates
+PASS: P9 correction replacement

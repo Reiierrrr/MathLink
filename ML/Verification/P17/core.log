@@ -1,0 +1,239 @@
+Running main
+PASS: linear equation
+PASS: brackets and negative numbers
+PASS: x on both sides
+PASS: fractional solution
+PASS: all real solutions
+PASS: no solution
+PASS: valid algebra step
+PASS: invalid arithmetic step
+PASS: standard precedence
+PASS: power before unary minus
+PASS: right-associative exponent
+PASS: Unicode operators
+PASS: decimal cancellation
+PASS: reject division by zero
+PASS: reject nonlinear equation
+PASS: reject variable denominator
+PASS: reject wrong variable
+PASS: reject malformed equation
+PASS: reject incomplete input
+PASS: reject ambiguous digit sequences
+PASS: two real roots
+PASS: descending parabola
+PASS: decimal repeated root
+PASS: no real roots
+PASS: zero root
+PASS: zero leading coefficient
+PASS: decimal input
+PASS: out-of-range rejected
+PASS: non-finite rejected
+PASS: limited precision
+PASS: vertex and gradient
+PASS: scanned calculation
+PASS: scanned equation
+PASS: scanned steps
+PASS: scanned step error
+PASS: empty scan
+PASS: explain balance
+PASS: first incorrect step only
+PASS: wrong numeric equality
+PASS: chained arithmetic lines
+PASS: undefined numeric step
+PASS: malformed line cannot be inserted
+PASS: no unique solution
+PASS: invalid scan
+PASS: unbalanced right side
+PASS: identity replacing equation
+PASS: Arabic numerals
+PASS: alternate multiplication
+PASS: variable preserved
+PASS: one equals
+PASS: wrong step preserved
+PASS: ambiguous zero
+PASS: empty scan
+PASS: differentiate
+PASS: stacked dy dx
+PASS: contextual derivative
+PASS: require function
+PASS: integrate
+PASS: power of bracket
+PASS: superscript 10
+PASS: numeric superscript 4
+PASS: power of constant
+PASS: polynomial limits
+PASS: reject variable division
+PASS: no unsupported function
+PASS: solve with trailing equals
+PASS: fraction stack aligned with equals
+PASS: isolated lines stay separate
+PASS: raised exponent
+PASS: square after spatial repair
+PASS: degree mode
+PASS: cosine
+PASS: undefined tangent
+PASS: ambiguous argument
+PASS: two column polynomial
+PASS: incomplete expression
+PASS: no invented product
+PASS: read product
+PASS: columns
+PASS: both raised twos
+PASS: flat 22
+PASS: linked solve request
+PASS: linked y request
+PASS: standalone solve y
+PASS: mixed variables are not the same variable
+PASS: missing right hand side
+PASS: y binding
+PASS: no implicit solve from a function
+PASS: center dot before differential
+PASS: decimal and dot
+PASS: bounded integral
+PASS: reversed limits
+PASS: malformed upper bound
+PASS: function power
+PASS: value
+PASS: slope
+PASS: second derivative
+PASS: no definition
+PASS: invalid power
+99 checks passed.
+PASS: P9 worksheet dependency chain
+PASS: P9 worksheet redefinition
+PASS: P9 undefined variable
+PASS: P9 worksheet rejects equation
+PASS: P9 worksheet division by zero
+PASS: P9 correction candidates
+PASS: P9 correction replacement
+Running GraphTests
+Graph checks passed. One 480-segment quadratic, Linux CPU median/p95 ms 0.268555999923592 0.3894179999406333
+Running Engine15
+24 engine checks and 13 physics examples passed
+Running Adapt15
+Layout maximum probability difference 2.9802322e-07
+Linux layout only ms, median/p95 4.327709999984108 6.619569000008596
+Personal persistence, deletion and legacy decode passed
+PenDigits test writers 14 held-out 2798 suggestion correct/wrong 1676 0 glyph top-1 before/after 2728 2745
+Running Pro15Tests
+18 P15 checks passed
+Running RecognitionTests
+232 of 232 recognition and layout fixture checks passed.
+Running HandwritingTests
+Read 5+5= | approved | Pen shapes · 5+5 / Whole line ·  / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / P12 · equation and symbol readers agree / ms · whole OCR 0.3 · shapes and crops 10.0 · layout 45.8 · decision 0.9
+Read 5+5= | approved | Pen shapes · 5+5 / Whole line · 5→5 / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / P12 · equation and symbol readers agree / ms · whole OCR 0.2 · shapes and crops 0.8 · layout 14.4 · decision 1.0
+Read 5^3= | approved | Pen shapes · 5^3 / Whole line · 53 / Next layout · 9^3 · gap 6.70 / P12 equations · 5^3= · minimum 0.999 · margin 0.997 / P12 · equation and symbol readers agree / ms · whole OCR 0.2 · shapes and crops 0.3 · layout 6.2 · decision 2.2
+Read 5^4= | approved | Pen shapes · 5^4 / Whole line ·  / Next layout · 9^4 · gap 5.23 / P12 equations · 5^4= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 13.0 · decision 0.8
+Read 6+6= | approved | Pen shapes · 6+6 / Whole line ·  / Next layout · 0+6 · gap 4.89 / P12 equations · 6+6= · minimum 0.999 · margin 0.998 / P12 · equation and symbol readers agree / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 11.2 · decision 2.9
+Read (5)/(5)= | approved | Pen shapes · (5)/(5) / Whole line ·  / P7 layout · (5)/(5)= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 0.5 · decision 0.3
+Read (5)/(2)= | approved | Pen shapes · (5)/(2) / Whole line ·  / P7 layout · (5)/(2)= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 0.4 · decision 0.3
+Read (1)/(2)+(3)/(4)= | approved | Whole line ·  / Raised strokes · []    Fractions · 2 / Next layout · (1)/(2)+(3)/(21) · gap 2.41 / P7 layout · (1)/(2)+(3)/(4)= · minimum 0.962 · margin 0.932 / ms · whole OCR 1.6 · shapes and crops 0.0 · layout 1.8 · decision 1.8
+Read 1+(5)/(2)= | approved | Whole line ·  / Raised strokes · []    Fractions · 1 / P7 layout · 1+(5)/(2)= · minimum 0.961 · margin 0.932 / ms · whole OCR 0.1 · shapes and crops 0.1 · layout 1.0 · decision 0.8
+Read 5+5= | Check 5 or 6 | Pen shapes · 5+5 / Whole line · 6+6 | 6+6 / Digit conflict · 5+5= / 6+6= / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.7 · layout 14.6 · decision 0.7
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1, 2] + · geometry 1.00 · margin 1.00 | [3] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read 5^3= | Check 5 or 6 | Pen shapes · 5^3 / Whole line · 6^3 / Digit conflict · 5^3= / 6^3= / Next layout · 9^3 · gap 6.70 / P12 equations · 5^3= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.2 · layout 5.2 · decision 1.1
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1] 3 · cnn 1.00 · margin 1.00 · P6 3 1.00
+Read 5+5= | Check 5+5= or 6+4= | Pen shapes · 5+5 / Whole line · 6+4 / Digit conflict · 5+5= / 6+4= / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.6 · layout 12.4 · decision 0.7
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1, 2] + · geometry 1.00 · margin 1.00 | [3] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read (5)/(5)= | Check (5)/(5)= or 6/6= | Pen shapes · (5)/(5) / Whole line · 6/6 / P7 layout · (5)/(5)= · minimum 0.999 · margin 0.997 / ms · whole OCR 1.0 · shapes and crops 0.3 · layout 0.6 · decision 0.4
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1] / · geometry 1.00 · margin 1.00 | [2] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read 5+5= | Check 5+5= or 5-5= | Pen shapes · 5+5 / Whole line · 5-5 / Next layout · 5+9 · gap 4.82 / P12 equations · 5+5= · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 1.0 · layout 9.9 · decision 0.8
+[0] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00 | [1, 2] + · geometry 1.00 · margin 1.00 | [3] 5 · cnn 1.00 · margin 1.00 · P6 5 1.00
+Read 5y+5=0 | approved | Pen shapes · 5y+5=0 / Whole line ·  / Next layout · 59+5=0 · gap 3.57 / P12 equations · 5y+5=0 · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.5 · layout 22.0 · decision 2.5
+Read y= | approved | Whole line ·  / Raised strokes · []    Fractions · 0 / Pen shapes · y= / P7 layout · y= · minimum 0.999 · margin 0.998 / ms · whole OCR 0.3 · shapes and crops 0.2 · layout 0.2 · decision 0.2
+Read +1= | Check how the symbols are grouped | Pen shapes · +1 / Whole line ·  / P12 draft · +1= / ms · whole OCR 0.1 · shapes and crops 0.1 · layout 6.0 · decision 0.3
+[0, 1] + · geometry 0.80 · margin 0.69 · P6 + 1.00 | [2] 1 · sequence 0.91 · margin 0.85 · CNN 1 0.96
+Read (4 | Check how the symbols are grouped | Whole line ·  / Raised strokes · []    Fractions · 0 / P12 draft · (4 / ms · whole OCR 0.1 · shapes and crops 17.0 · layout 10.2 · decision 0.8
+[0] ( · sequence 0.92 · margin 0.87 · CNN ( 1.00 | [1, 2] 4 · sequence 0.98 · margin 0.96 · CNN 4 1.00
+Read y=3x^3+5x | approved | Pen shapes · y=3x^3+5x / Whole line ·  / Next layout · y=3x^3+9x · gap 4.18 / P12 equations · y=3x^3+5x · minimum 0.999 · margin 0.997 / ms · whole OCR 0.1 · shapes and crops 0.9 · layout 39.8 · decision 1.7
+Read dy/dx= | approved | Pen shapes · dy/dx / Whole line ·  / P7 layout · dy/dx= · minimum 0.999 · margin 0.998 / ms · whole OCR 0.1 · shapes and crops 0.3 · layout 4.0 · decision 0.4
+Read ∫3x^2+x+5dx= | approved | Pen shapes · ∫3x^2+x+5dx / Whole line ·  / Next layout · ∫3x^2+x+9dx · gap 6.49 / P12 equations · ∫3x^2+x+5dx= · minimum 0.995 · margin 0.994 / ms · whole OCR 0.1 · shapes and crops 0.7 · layout 42.2 · decision 2.2
+P12 equations · pass
+P7 CNN · pass
+RowNet 102M v5 · pass · 341 ms
+Test mask read as 5y+5=0
+Calculator · 4 of 4 passed
+Stroke checks · 6 of 6 passed
+Page layout · 4 of 4 passed
+Synthetic samples only. Try your own writing next.
+103 of 103 aligned ink checks passed
+Running ModelTests
+RowNet maximum logit difference 0.001701355
+Running Glyph7Tests
+CNN parity 10 max feature error 0.0 max logit error 1.1444092e-05
+Running Equation8Tests
+P8 Swift/Python parity · max feature error 0.0 max output error 6.67572e-06
+P8 row 2+7
+PASS P8 features, quantized output, coverage, stroke order, cancellation and invalid inputs
+Running Equation12Tests
+P12 Swift/Python parity · max feature error 0.0 max output error 1.1444092e-05
+P12 row 2+7
+PASS P12 features, quantized output, coverage, stroke order, cancellation and invalid inputs
+Running DraftTests
+PASS draft alternatives, results, conflicts, invalid expressions, approval isolation and modes
+Running Consensus13Tests
+12 P13 consensus checks passed
+Running CompactBench
+Compact Swift/Python parity 10 max absolute logit error 7.6293945e-06
+Running AutoReplay
+522 automatic transcripts and values independently checked
+TOTAL [230, 230, 230, 0, 0, 0]
+TOTAL [300, 297, 292, 0, 8, 0]
+MISS 9+2= 9+1= Auto · digit margin 0.441 · similarity 0.797 
+MISS (5)/(8)= (5)/(8)= Whole line ·  Check the handwriting
+MISS 0^3= 0^3= Whole line ·  Check how the symbols are grouped
+MISS (1)/(9)= (1)/(9)= Whole line ·  Check the handwriting
+MISS 9^3= 1^3= Auto · digit margin 0.412 · similarity 0.853 
+MISS 1+8= 7+8= Whole line ·  
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS 1+3= 1+9= Auto · digit margin 0.269 · similarity 0.695 
+MISS 5^3= 3^3= Whole line ·  Check the handwriting
+MISS (0)/(1)= (0)/(2)= Auto · digit margin 0.176 · similarity 0.788 
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS 9^5= 7^5= Auto · digit margin 0.071 · similarity 0.894 
+MISS 6+6= 6+x= Whole line ·  Check how the symbols are grouped
+MISS (1)/(9)= (1)/(7)= Auto · digit margin 0.166 · similarity 0.921 
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS (5)/(5)= (3)/(5)= Whole line ·  Check the handwriting
+MISS 0^0= 0^0= Whole line ·  Check 0 or 5
+MISS 9^1= 8^1= Auto · digit margin 0.295 · similarity 0.654 
+Linux replay ms median/p95 1.6966769999271492 5.7341960000485415
+../data/extra14.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [600, 589, 582, 8, 10, 1]
+fraction [200, 197, 195, 2, 3, 1]
+power [200, 196, 191, 3, 6, 0]
+sum [200, 196, 196, 3, 1, 0]
+Visual verifier enabled
+520 automatic transcripts and values independently checked
+TOTAL [230, 230, 229, 0, 1, 0]
+TOTAL [300, 297, 291, 0, 9, 0]
+MISS 9+2= 9+1= Auto · digit margin 0.441 · similarity 0.797 
+MISS (5)/(8)= (5)/(8)= Whole line ·  Check the handwriting
+MISS 0^3= 0^3= Whole line ·  Check how the symbols are grouped
+MISS (1)/(9)= (1)/(9)= Whole line ·  Check the handwriting
+MISS 9^3= 1^3= Auto · digit margin 0.412 · similarity 0.853 
+MISS 1+8= 7+8= Whole line ·  
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS 1+3= 1+9= Auto · digit margin 0.269 · similarity 0.695 Check the handwriting
+MISS 5^3= 3^3= Whole line ·  Check the handwriting
+MISS (0)/(1)= (0)/(2)= Auto · digit margin 0.176 · similarity 0.788 
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS 9^5= 7^5= Auto · digit margin 0.071 · similarity 0.894 
+MISS 6+6= 6+x= Whole line ·  Check how the symbols are grouped
+MISS (1)/(9)= (1)/(7)= Auto · digit margin 0.166 · similarity 0.921 
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS (5)/(5)= (3)/(5)= Whole line ·  Check the handwriting
+MISS 0^0= 0^0= Whole line ·  Check 0 or 5
+MISS 9^1= 8^1= Auto · digit margin 0.295 · similarity 0.654 Check the handwriting
+Linux replay ms median/p95 1.8789639999567953 4.136158000051182
+../data/extra14.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [600, 589, 582, 6, 12, 1]
+fraction [200, 197, 195, 2, 3, 1]
+power [200, 196, 191, 2, 7, 0]
+sum [200, 196, 196, 2, 2, 0]
+Storage, graph payload, recovery and deletion checks passed.
+5 gesture geometry checks passed
+4 LaTeX checks passed
+7 algebra and calculus step checks passed
+rows 89 unique prompts 39 grammar accepts 72 first 63 top3 69 equal-prompt average 0.7417582417582417
+no OCR, app first 73 equal-prompt average 0.8776556776556776 approved transcripts 4 wrong approved 0

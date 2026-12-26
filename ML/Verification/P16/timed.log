@@ -1,0 +1,47 @@
+Linux replay ms median/p95 1.1877999997977895 1.554513999963092
+data/p6_replay.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [230, 230, 230, 0, 0, 0]
+addition [75, 75, 75, 0, 0, 0]
+conflicting OCR [30, 30, 30, 0, 0, 0]
+fraction [50, 50, 50, 0, 0, 0]
+power [75, 75, 75, 0, 0, 0]
+MISS (5)/(9)= (5)/(9)= Whole line ·  Check the handwriting
+MISS 7^3= 7^3= Pen shapes · 7^3 Check the handwriting
+MISS 4+1= 1+4= Whole line · 1+4 | 1+4 Check the handwriting
+MISS (1)/(7)+(1)/(2)= (1)/(2)+(7)/(2)= Whole line ·  Check how the symbols are grouped
+MISS 2+(8)/(7)= 2+(8)/(7)= Whole line ·  Check the handwriting
+MISS 2+8= 2+8= Whole line · 8+2 | 8+2 Check 2+8= or 8+2=
+MISS (5)/(6)= (5)/(6)= Whole line ·  Check the handwriting
+MISS (3)/(6)= (1)/(6)= Whole line ·  Check how the symbols are grouped
+Linux replay ms median/p95 1.2198469999020745 2.2705639999003324
+data/stress7.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [300, 297, 292, 0, 8, 0]
+prefix [60, 60, 59, 0, 1, 0]
+raised [60, 60, 59, 0, 1, 0]
+same sum conflict [60, 59, 58, 0, 2, 0]
+two bars [60, 59, 59, 0, 1, 0]
+unequal [60, 59, 57, 0, 3, 0]
+MISS 9+2= 9+1= Auto · digit margin 0.441 · similarity 0.797 
+MISS (5)/(8)= (5)/(8)= Whole line ·  Check the handwriting
+MISS 0^3= 0^3= Whole line ·  Check how the symbols are grouped
+MISS (1)/(9)= (1)/(9)= Whole line ·  Check the handwriting
+MISS 9^3= 1^3= Auto · digit margin 0.412 · similarity 0.853 
+MISS 1+8= 7+8= Whole line ·  
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS 1+3= 1+9= Auto · digit margin 0.269 · similarity 0.695 
+MISS 5^3= 3^3= Whole line ·  Check the handwriting
+MISS (0)/(1)= (0)/(2)= Auto · digit margin 0.176 · similarity 0.788 
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS 9^5= 7^5= Auto · digit margin 0.071 · similarity 0.894 
+MISS 6+6= 6+x= Whole line ·  Check how the symbols are grouped
+MISS (1)/(9)= (1)/(7)= Auto · digit margin 0.166 · similarity 0.921 
+MISS 0^0= 0^0= Pen shapes · 0^0 
+MISS (5)/(5)= (3)/(5)= Whole line ·  Check the handwriting
+MISS 0^0= 0^0= Whole line ·  Check 0 or 5
+MISS 9^1= 8^1= Auto · digit margin 0.295 · similarity 0.654 
+Linux replay ms median/p95 1.2415990001954924 1.7220519998772943
+data/extra14.json [N, exact, exact auto, wrong auto, reviews, wrong transcript with same value]
+TOTAL [600, 589, 582, 8, 10, 1]
+fraction [200, 197, 195, 2, 3, 1]
+power [200, 196, 191, 3, 6, 0]
+sum [200, 196, 196, 3, 1, 0]

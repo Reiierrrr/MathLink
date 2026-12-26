@@ -1,0 +1,9 @@
+{
+  "train": 7494,
+  "test": 3498,
+  "test_correct": 3473,
+  "support": 872,
+  "gamma": 0.026865671641791045,
+  "sha256": "85dfafbbc005b273b3f8ba93fc9e51fc7b455370a7f871e46c367692a001b536",
+  "bytes": 1395384
+}

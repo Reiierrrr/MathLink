@@ -1,0 +1,55 @@
+name: iOS build and mathematics checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mathematics engine tests
+        run: |
+          swiftc MathInk.swiftpm/Sources/Math/*.swift Tests/main.swift -o /tmp/mathink-tests
+          /tmp/mathink-tests
+      - name: Recognition and layout fixtures
+        run: |
+          swiftc MathInk.swiftpm/Sources/Math/*.swift Tests/RecognitionTests.swift -o /tmp/mathink-recognition
+          /tmp/mathink-recognition
+      - name: Local storage checks
+        run: |
+          swiftc MathInk.swiftpm/Sources/Models/Notebook.swift MathInk.swiftpm/Sources/Services/NotebookStore.swift Tests/StorageTests.swift -o /tmp/mathink-storage
+          /tmp/mathink-storage
+      - name: Compile the native app
+        run: |
+          xcodebuild -project MathInk.xcodeproj -scheme MathInk \
+            -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build
+      - name: Compare Swift model with Python fixture
+        run: |
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/ModelTests.swift -o /tmp/mathlink-model
+          /tmp/mathlink-model
+      - name: Compact Swift model parity
+        run: |
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/CompactBench.swift -o /tmp/mathlink-compact
+          /tmp/mathlink-compact
+      - name: CNN parity and page-coordinate checks
+        run: |
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/Glyph7Tests.swift -o /tmp/mathlink-glyph7
+          /tmp/mathlink-glyph7
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/HandwritingTests.swift -o /tmp/mathlink-ink7
+          /tmp/mathlink-ink7
+      - name: Full equation model parity
+        run: |
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/Equation8Tests.swift -o /tmp/mathlink-eqn8
+          /tmp/mathlink-eqn8
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/Equation12Tests.swift -o /tmp/mathlink-eqn12
+          /tmp/mathlink-eqn12
+          swiftc -O MathInk.swiftpm/Sources/Math/*.swift Tests/DraftTests.swift -o /tmp/mathlink-draft
+          /tmp/mathlink-draft
+      - name: Verify package contents
+        run: |
+          python3 package.py
+          python3 Tests/check_release.py
