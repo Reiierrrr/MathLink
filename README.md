@@ -11,3 +11,11 @@ The page menu offers Check Auto digits with Visual17. It starts off. Turning it 
 See [the test guide](TESTS.md) for reproduction and [the evaluation report](REPORT.md) for handwriting results. The P18.1 patch updates calibration, graph coordinates and Accelerate calls. Native iPad validation is pending. MathWriting-derived assets carry CC BY-NC-SA 4.0 restrictions. See [model credits](ML/README.md).
 
 The GitHub edition stores RowNet and Layout15 in numbered parts inside their .bin folders. Both are loaded automatically. Keep the folders intact.
+
+## P19 GPU training
+
+[Open P19 in Colab](https://colab.research.google.com/github/Reiierrrr/MathLink/blob/main/ML/MathLink_P19.ipynb) · [Notebook source](ML/MathLink_P19.ipynb)
+
+If Colab cannot open this private repo, download the notebook from GitHub and upload it in Colab using File → Upload notebook. The notebook is self-contained. Select a GPU under Runtime → Change runtime type, choose Run all, and authorize your Drive. Resume with the same settings after a disconnect. Outputs go to My Drive / MathLink-P19 / transformer-v1. Keep the best.pt checkpoint, vocab.json and metrics.json. The PyTorch checkpoint still needs conversion and integration before iPad use.
+
+The target is 576 exact transcriptions across the frozen 720 examples. This notebook leaves the shipped P18.1 models unchanged. See the notebook for MathWriting attribution and noncommercial license terms.
